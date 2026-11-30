@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="86" y1="42" x2="832" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2D4A8"/>
+      <stop offset=".48" stop-color="#697C62"/>
+      <stop offset="1" stop-color="#182923"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="202" y1="248" x2="706" y2="739" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9DAB5"/>
+      <stop offset=".52" stop-color="#AA9B76"/>
+      <stop offset="1" stop-color="#536454"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="314" y1="221" x2="612" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1BA"/>
+      <stop offset=".4" stop-color="#D89B4E"/>
+      <stop offset="1" stop-color="#65432D"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 263 -263 0 458 346)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4DEAA" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#F4DEAA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v900H0z"/>
+  <circle cx="458" cy="346" r="263" fill="url(#sun)"/>
+  <path d="M145 900V420c0-173 140-313 313-313s313 140 313 313v480h-90V420c0-123-100-223-223-223S235 297 235 420v480h-90Z" fill="url(#stone)" opacity=".8"/>
+  <path d="M450 240c-70 86-124 169-124 263 0 82 54 142 124 142s124-60 124-142c0-94-54-177-124-263Z" fill="url(#gold)"/>
+  <path d="M450 321c-31 50-57 105-57 158 0 46 25 77 57 77s57-31 57-77c0-53-26-108-57-158Z" fill="#F3DDA8" opacity=".8"/>
+  <path d="M0 746c156-80 282-93 450-41 169 53 302 37 450-36v231H0V746Z" fill="#192B25" opacity=".82"/>
+  <circle cx="155" cy="172" r="5" fill="#F7E5B6"/>
+  <circle cx="742" cy="247" r="4" fill="#F7E5B6" opacity=".8"/>
+  <circle cx="716" cy="622" r="6" fill="#E4B66F" opacity=".8"/>
+</svg>

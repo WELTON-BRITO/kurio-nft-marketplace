@@ -1,0 +1,117 @@
+.hero-art {
+  isolation: isolate;
+}
+.hero-art .hero-collection-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.hero-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(17, 18, 16, 0.04) 36%, rgba(17, 18, 16, 0.76) 100%);
+  pointer-events: none;
+}
+.hero-art .hero-caption {
+  z-index: 2;
+  right: 24px;
+  color: #fff;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+}
+.hero-art .hero-caption span {
+  color: #f2bd78;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+.hero-art .hero-caption b {
+  font-size: 22px;
+}
+.hero-art .hero-caption p {
+  max-width: 330px;
+  margin: 2px 0 0;
+  color: #f5eee7;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.hero-art .hero-stamp {
+  z-index: 2;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.75);
+  background: rgba(18, 20, 19, 0.25);
+}
+.hero-copy .hero-dots {
+  position: static;
+  z-index: 3;
+  gap: 10px;
+  margin: 26px 0 0;
+}
+.hero-copy .hero-dots button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.hero-copy .hero-dots button span {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: #a8927a;
+  transition:
+    width 0.18s ease,
+    background-color 0.18s ease;
+}
+.hero-copy .hero-dots button[aria-pressed='true'] span {
+  width: 20px;
+  background: #df9148;
+}
+.hero-copy .hero-clear-filter {
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #d9b795;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.hero-collection-loading,
+.hero-collection-error {
+  position: relative;
+  z-index: 2;
+  max-width: 280px;
+  padding: 16px;
+  border-radius: 10px;
+  color: #fff;
+  background: rgba(18, 20, 19, 0.72);
+  text-align: center;
+}
+.hero-collection-error {
+  color: #ffd4c8;
+}
+@media (max-width: 760px) {
+  .hero-dots {
+    justify-content: center;
+    margin-top: 18px;
+  }
+  .hero-caption {
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+  }
+  .hero-caption b {
+    font-size: 19px;
+  }
+}

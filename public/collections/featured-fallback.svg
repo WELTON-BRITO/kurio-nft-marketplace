@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="fallback" x1="90" y1="70" x2="810" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7C498"/>
+      <stop offset=".52" stop-color="#7F927D"/>
+      <stop offset="1" stop-color="#263D38"/>
+    </linearGradient>
+    <linearGradient id="object" x1="278" y1="257" x2="632" y2="692" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1C7"/>
+      <stop offset=".55" stop-color="#D99D58"/>
+      <stop offset="1" stop-color="#805640"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fallback)" d="M0 0h900v900H0z"/>
+  <circle cx="450" cy="450" r="290" stroke="#F8E8C8" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M450 205 665 450 450 695 235 450l215-245Z" fill="url(#object)"/>
+  <circle cx="450" cy="450" r="118" fill="#304B46" fill-opacity=".72"/>
+  <circle cx="450" cy="450" r="69" fill="#EBD6A8"/>
+</svg>

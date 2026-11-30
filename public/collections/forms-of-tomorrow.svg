@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="89" y1="68" x2="806" y2="862" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0B88C"/>
+      <stop offset=".48" stop-color="#C86F64"/>
+      <stop offset="1" stop-color="#34274B"/>
+    </linearGradient>
+    <linearGradient id="formA" x1="271" y1="192" x2="619" y2="661" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7BC"/>
+      <stop offset=".48" stop-color="#E9A768"/>
+      <stop offset="1" stop-color="#99576B"/>
+    </linearGradient>
+    <linearGradient id="formB" x1="469" y1="325" x2="766" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7D5B6"/>
+      <stop offset=".52" stop-color="#648F93"/>
+      <stop offset="1" stop-color="#35445D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h900v900H0z"/>
+  <circle cx="450" cy="450" r="323" stroke="#F7E5C5" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="450" cy="450" r="256" stroke="#F7E5C5" stroke-opacity=".2"/>
+  <path d="M290 655V357c0-91 74-165 165-165s165 74 165 165v298H510V357c0-30-25-55-55-55s-55 25-55 55v298H290Z" fill="url(#formA)"/>
+  <path d="m477 502 132-132 164 164-132 132-164-164Z" fill="url(#formB)"/>
+  <path d="m477 502 132-132 82 82-132 132-82-82Z" fill="#D6DDC5" fill-opacity=".72"/>
+  <ellipse cx="450" cy="700" rx="278" ry="38" fill="#241F3A" fill-opacity=".42"/>
+  <path d="M160 785h580" stroke="#F7E5C5" stroke-opacity=".62" stroke-width="2"/>
+  <circle cx="183" cy="256" r="8" fill="#FFE7BC"/>
+  <circle cx="732" cy="246" r="5" fill="#D6DDC5"/>
+  <circle cx="202" cy="609" r="4" fill="#FFE7BC"/>
+</svg>
